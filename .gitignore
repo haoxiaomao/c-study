@@ -1,0 +1,36 @@
+# 编译产物
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.dylib
+*.d
+*.gch
+*.pch
+
+# 调试与符号文件
+*.pdb
+*.idb
+*.ilk
+*.map
+*.dSYM/
+*.su
+
+# 构建目录
+build/
+bin/
+dist/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
